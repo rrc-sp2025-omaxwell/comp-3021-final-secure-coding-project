@@ -1,0 +1,39 @@
+{
+  "name": "community-support-tracker",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/rrc-sp2025-omaxwell/Community-Support-Tracker#readme",
+  "bugs": {
+    "url": "https://github.com/rrc-sp2025-omaxwell/Community-Support-Tracker/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rrc-sp2025-omaxwell/Community-Support-Tracker.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "script.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0",
+    "jest-junit": "^16.0.0",
+    "jsdom": "^26.1.0"
+  },
+  "jest": {
+    "reporters": [
+      "default",
+      [
+        "jest-junit",
+        {
+          "outputDirectory": "test-results/jest"
+        }
+      ]
+    ]
+  }
+}
